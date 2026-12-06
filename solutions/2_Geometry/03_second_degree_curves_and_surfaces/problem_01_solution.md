@@ -31,13 +31,13 @@ For each one, identify the most important features and make a sketch. Explain wh
   - **Intercepts:** $(\pm 3, 0)$ on the $x$-axis and $(0, \pm 3)$ on the $y$-axis.
 - **ASCII Sketch:**
   ```text
-         y
-         ^
-         |     . - ~ ~ ~ - .
-         |   .                 .
-         |  .                   .
-  <------+--------- (0,0) --------+------> x
-         |  .        (3,0)      .
-         |   .                 .
-         |     ' - . _ _ _ . '
-         |          (0,-3)
+                y
+                ^
+                |    (0,3)
+                |  .-~~~~~-.
+                | /    |    \
+  <-------------+------*------+-------------> x
+           (-3,0)|   (0,0)    |(3,0)
+                | \    |    /
+                |  '-_____-'
+                |    (0,-3)
