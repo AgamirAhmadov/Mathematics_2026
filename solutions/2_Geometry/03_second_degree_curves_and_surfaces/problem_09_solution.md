@@ -47,4 +47,22 @@ $$\frac{x^2}{9} + \frac{y^2}{4} + \frac{0^2}{16} = 1 \implies \frac{x^2}{9} + \f
 
 ### 3. Behavior of the Cross-Sections $z = c$ for $\lvert c \rvert < 4$
 
-Substitute a general horizontal plane
+Substitute a general horizontal plane $z = c$ (with $\lvert c \rvert < 4$) into the ellipsoid equation and isolate the $x$- and $y$-terms on the left-hand side:
+
+$$\frac{x^2}{9} + \frac{y^2}{4} + \frac{c^2}{16} = 1 \implies \frac{x^2}{9} + \frac{y^2}{4} = 1 - \frac{c^2}{16}$$
+
+Because $\lvert c \rvert < 4$, we have $c^2 < 16$, so the right-hand side $k(c) = 1 - \dfrac{c^2}{16}$ is strictly positive ($0 < 1 - \dfrac{c^2}{16} \le 1$). Divide both sides by $1 - \dfrac{c^2}{16}$ to write the slice in canonical ellipse form:
+
+$$\frac{x^2}{9\left(1 - \dfrac{c^2}{16}\right)} + \frac{y^2}{4\left(1 - \dfrac{c^2}{16}\right)} = 1$$
+
+From the denominators, the semiaxes of the horizontal slice at height $z = c$ are:
+
+$$a(c) = 3\sqrt{1 - \frac{c^2}{16}}, \qquad b(c) = 2\sqrt{1 - \frac{c^2}{16}}$$
+
+#### How the Cross-Sections Change as $\lvert c \rvert$ Increases from $0$ toward $4$
+
+| Height $z = c$ | Right-Hand Side $1 - \dfrac{c^2}{16}$ | $x$-Semiaxis $a(c)$ | $y$-Semiaxis $b(c)$ | Cross-Section Geometry |
+| :--- | :--- | :--- | :--- | :--- |
+| $c = 0$ | $1$ | $3$ | $2$ | Largest (equatorial) ellipse |
+| $0 < \lvert c \rvert < 4$ | $1 - \dfrac{c^2}{16} \in (0, 1)$ | $3\sqrt{1 - \dfrac{c^2}{16}}$ | $2\sqrt{1 - \dfrac{c^2}{16}}$ | Similar scaled-down ellipses (ratio $a(c)/b(c) = 3/2$) |
+| $\lvert c \rvert \to 4^-$ | $\to 0^+$ | $\to 0^+$
