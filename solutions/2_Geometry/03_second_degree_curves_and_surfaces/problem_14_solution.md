@@ -27,7 +27,7 @@ Analyze the horizontal and vertical coordinate cross-sections of $x^2 + y^2 = z^
 1. **Horizontal Cross-Sections $z = c$ (planes parallel to the $xy$-plane):**
    $$x^2 + y^2 = c^2$$
    - **For $c \neq 0$:** A **circle** in the plane $z = c$ centered at $(0, 0, c)$ with radius $R_1(c) = \sqrt{c^2} = \lvert c \rvert$.
-   - **For $c = 0$:** $x^2 + y^2 = 0$, which reduces to the **single vertex point** $(0, 0, 0)$.
+   - **For $c = 0$:** $x^2 + y^2 = 0$, which reduces to the **single apex (vertex) point** $(0, 0, 0)$.
 
 2. **Vertical Cross-Section $x = 0$ (in the $yz$-plane):**
    $$0^2 + y^2 = z^2 \implies z^2 = y^2 \implies z = \pm y$$
@@ -37,20 +37,21 @@ Analyze the horizontal and vertical coordinate cross-sections of $x^2 + y^2 = z^
    $$x^2 + 0^2 = z^2 \implies z^2 = x^2 \implies z = \pm x$$
    This also consists of **two intersecting straight lines** ($z = x$ and $z = -x$) crossing at $(0, 0, 0)$.
 
-- **Qualitative Sketch ($x^2 + y^2 = z^2$ — Double Cone):**
+- **Qualitative Sketch ($x^2 + y^2 = z^2$ — Right Circular Double Cone):**
   ```text
                z
                ^
          . - ~ | ~ - .        <-- Circle at z = +c (R = |c|)
         (      |      )
-         \     |     /
+         ' - ._|_. - '
           \    |    /
-           \   |   /          <-- Straight generator lines z = ±x, z = ±y
+           \   |   /          <-- Slanted generator lines z = ±x, z = ±y
             \  |  /
-  -----------+---*-----------> x,y   <-- Apex / vertex at (0,0,0)
+  -----------+---*-----------> x, y   <-- Apex / vertex at (0, 0, 0)
             /  |  \
            /   |   \
           /    |    \
-         /     |     \
-        (      |      )       <-- Circle at z = -c (R = |c|)
-         ' - ._|_. - '
+       . - ~ ~ | ~ ~ - .
+      (        |        )     <-- Circle at z = -c (R = |c|)
+       ' - . _ | _ . - '
+               |
