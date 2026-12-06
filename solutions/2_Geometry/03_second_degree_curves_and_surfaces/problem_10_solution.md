@@ -45,7 +45,7 @@ Analyze the coordinate plane slices and horizontal level curves of $z = x^2 + y^
          . - ~|~ - .        <-- Circular level curve z = c > 0
        (      |      )
         ' - ._|_. - '
-         \    |    /        <-- Upward parabolas (x=0 and y=0)
+         \    |    /        <-- Upward parabolas (x = 0 and y = 0)
           \   |   /
            \  |  /
             ' * '           <-- Global minimum vertex (0,0,0)
