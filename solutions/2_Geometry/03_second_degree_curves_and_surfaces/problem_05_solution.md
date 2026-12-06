@@ -44,16 +44,20 @@ $$\frac{x^2}{16} - \frac{y^2}{9} = 0 \implies \frac{y^2}{9} = \frac{x^2}{16} \im
 
 ### 3. Sketch of the Hyperbola and Asymptotes
 
-Draw the central reference rectangle bounded by $x = \pm 4$ and $y = \pm 3$, sketch its diagonals as the asymptotes $y = \pm\frac{3}{4}x$, and draw the two branches opening left and right from the vertices $(-4, 0)$ and $(4, 0)$:
+Draw the central reference rectangle bounded by $x = \pm 4$ and $y = \pm 3$, extend its diagonals as the asymptotes $y = \pm\frac{3}{4}x$, and draw the left branch opening leftward from vertex $V_1(-4, 0)$ and the right branch opening rightward from vertex $V_2(4, 0)$ so both branches hug the asymptotes as $\lvert x \rvert$ increases:
 
 ```text
-               y
-               ^
-          \    |    /
-            \  |  /
-       )      \|/      (
-  <------------*--------*--------> x
-       )      /|\(-4,0) (4,0)
-            /  |  \
-          /    |    \
-               |
+                      y
+                      ^
+        \             |             /       <-- Asymptotes: y = ±(3/4)x
+         \            |            /
+     .    \           |           /    .
+      \    \      +---+---+      /    /
+       \    \     |   |   |     /    /
+  <-----*----\----+---+---*----/----*------> x
+     V1(-4,0) \   | (0,0) |   /  V2(4,0)
+       /    /     |   |   |     \    \
+      /    /      +---+---+      \    \
+     '    /           |           \    '
+         /            |            \
+        /             |             \
